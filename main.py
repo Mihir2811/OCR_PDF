@@ -435,8 +435,6 @@ CSS = """
   color: var(--gv-text);
   background: #ffffff !important;
   color-scheme: light;
-    --font: Arial, Helvetica, sans-serif;
-  --font-mono: Consolas, "Courier New", monospace;
 
   --body-background-fill: #ffffff;
   --background-fill-primary: #ffffff;
@@ -608,6 +606,8 @@ FORCE_LIGHT_JS = """() => {
 }"""
 
 THEME = gr.themes.Base(
+    font=["Arial", "Helvetica", "sans-serif"],
+    font_mono=["Consolas", "Courier New", "monospace"],
     radius_size=gr.themes.sizes.radius_none,
 )
 
